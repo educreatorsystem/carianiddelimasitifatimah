@@ -1,0 +1,37 @@
+{
+  "id": "./",
+  "name": "Sistem Carian ID DELIMa - SMK Engku Husain",
+  "short_name": "DELIMa SMKEH",
+  "description": "Sistem Carian ID DELIMa Murid Sekolah Menengah Kebangsaan Engku Husain",
+  "lang": "ms-MY",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "background_color": "#f0f7ff",
+  "theme_color": "#006ec5",
+  "categories": [
+    "education",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "https://iili.io/oTgXBAN.md.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Cari Murid",
+      "short_name": "Cari",
+      "description": "Buka sistem carian DELIMa",
+      "url": "./"
+    }
+  ]
+}
